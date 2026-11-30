@@ -1,4 +1,3 @@
-
 <?php
 $file = fopen('pokemon.csv', 'r');
 fgetcsv($file);
